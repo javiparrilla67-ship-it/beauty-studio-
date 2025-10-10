@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Beauty Studio S.A.</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff8f0;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background-color: #f4c2c2;
+      text-align: center;
+      padding: 20px;
+    }
+    nav {
+      background-color: #ffe4e1;
+      text-align: center;
+      padding: 10px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px;
+    }
+    h2 {
+      color: #c71585;
+      text-align: center;
+    }
+    .contenedor-cajas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .caja {
+      border: 1px solid #ddd;
+      background-color: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+      width: 280px;
+    }
+    form {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+      max-width: 500px;
+      margin: auto;
+    }
+    form input, form select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    form input[type="submit"] {
+      background-color: #f4c2c2;
+      color: #333;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    form input[type="submit"]:hover {
+      background-color: #e8b1b1;
+    }
+    footer {
+      background-color: #f4c2c2;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+.carrusel {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 20px;
+  padding: 20px;
+  scroll-behavior: smooth;
+}
+.carrusel img {
+  width: 300px;
+  height: auto;
+  border-radius: 10px;
+  scroll-snap-align: center;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+.carrusel::-webkit-scrollbar {
+  height: 8px;
+}
+.carrusel::-webkit-scrollbar-thumb {
+  background-color: #f4c2c2;
+  border-radius: 4px;
+}
+  </style>
+</head>
+<body>
+
+ <header>
+  <div style="display: flex; align-items: center; justify-content: center; gap: 20px; padding: 20px; background-color: #f4c2c2;">
+    <img src="logo-beauty-studio.jpg" alt="Logo Beauty Studio S.A." style="height: 100px; border-radius: 8px;">
+    <div>
+      <h1 style="margin: 0;">Beauty Studio S.A.</h1>
+      <p style="margin: 0;">Tu belleza, nuestro arte</p>
+    </div>
+  </div>
+</header>
+
+  <nav>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#paquetes">Paquetes</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#productos">Productos</a>
+    <a href="#citas">Citas</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="nosotros">
+
+    <h2>Sobre Nosotros</h2>
+<div class="contenedor-cajas">
+    <div class="caja">
+      <p>Beauty Studio S.A. es un salón de belleza dedicado a resaltar tu estilo y bienestar. Contamos con profesionales altamente capacitados y productos de calidad para ofrecerte una experiencia única.</p>
+    </div>
+  
+    <div class="caja">
+      <h2>Misión</h2>
+      <p>Brindar servicios de belleza integrales con profesionalismo, innovación y calidez, resaltando la identidad y bienestar de cada cliente mediante técnicas modernas, productos de calidad y atención personalizada.</p>
+    </div>
+    <div class="caja">
+      <h2>Visión</h2>
+      <p>Ser el salón de belleza líder en la región, reconocido por su excelencia en servicio, innovación digital, formación continua y compromiso con la transformación estética y emocional de nuestros clientes.</p>
+    </div>
+  </div>
+</section>
+
+<section id="galeria">
+  <h2>Galería de Estilos</h2>
+  <div class="carrusel">
+    <img src="foto1.jpg" alt="Peinado con tiara">
+    <img src="foto2.jpg" alt="Corte bob moderno">
+    <img src="foto3.jpg" alt="Ponytail con trenzas y diadema">
+    <img src="foto4.jpg" alt="Color rojo vibrante">
+    <img src="foto5.jpg" alt="Peinado con accesorio plateado">
+    <img src="foto6.jpg" alt="Fade masculino">
+    <img src="foto7.jpg" alt="Diseño con cruces en fade">
+  </div>
+</section>
+
+  
+  <section id="paquetes">
+    <h2>Paquetes</h2>
+    <div class="contenedor-cajas">
+      <div class="caja">Belleza Completa</div>
+      <div class="caja">Fidelidad</div>
+      <div class="caja">Coloración de Cabello</div>
+      <div class="caja">Spa Party para Niñas</div>
+      <div class="caja">Tratamientos Faciales</div>
+      <div class="caja">Para Hombres</div>
+      <div class="caja">Manicura y Pedicura</div>
+      <div class="caja">Cuidado Capilar</div>
+      <div class="caja">Eventos Especiales</div>
+      <div class="caja">Novia</div>
+      <div class="caja">Día de Spa</div>
+      <div class="caja">Temporada</div>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <div class="contenedor-cajas">
+      <div class="caja">Corte básico, en capas, bob, pixie</div>
+      <div class="caja">Cepillado, alisado, ondas, recogido</div>
+      <div class="caja">Balayage, Ombré, fantasía, reflejos</div>
+      <div class="caja">Tinte completo, metálico, sin amoníaco</div>
+      <div class="caja">Uñas acrílicas clásicas, diseño, 3D</div>
+      <div class="caja">Manicura clásica, gel, francesa</div>
+      <div class="caja">Pedicura spa, exfoliación, parafina</div>
+      <div class="caja">Maquillaje natural, de noche, novia</div>
+      <div class="caja">Peinado elegante, ondas, recogido</div>
+      <div class="caja">Alaciado keratina, japonés, brasileño</div>
+      <div class="caja">Tratamiento hidratante, anti-frizz</div>
+      <div class="caja">Queratina y nanoplastia</div>
+      <div class="caja">Limpieza facial, exfoliación, vitamina C</div>
+      <div class="caja">Masajes relajantes, aromaterapia</div>
+      <div class="caja">Depilación cera, láser, brasileña</div>
+      <div class="caja">Rizos permanentes, afro, volumen</div>
+      <div class="caja">Bótox capilar hidratante, rejuvenecedor</div>
+    </div>
+  </section>
+
+  <section id="productos">
+    <h2>Productos</h2>
+    <div class="contenedor-cajas">
+      <div class="caja">Aceites Capilares</div>
+      <div class="caja">Acondicionador</div>
+      <div class="caja">Ampollas Intensivas</div>
+      <div class="caja">Cremas hidratantes faciales</div>
+      <div class="caja">Cremas post-coloración</div>
+      <div class="caja">Cremas para Peinar</div>
+      <div class="caja">Exfoliantes rostro y pies</div>
+      <div class="caja">Mascarillas faciales y capilares</div>
+      <div class="caja">Matizadores</div>
+      <div class="caja">Mousse o Espuma Capilar</div>
+      <div class="caja">Sérums Capilares</div>
+      <div class="caja">Shampoo</div>
+      <div class="caja">Spray Fijador</div>
+      <div class="caja">Spray Protector Térmico</div>
+      <div class="caja">Tinturas para el Cabello</div>
+      <div class="caja">Kit de tinte para cabello</div>
+    </div>
+  </section>
+
+  <section id="citas">
+    <h2>Agenda tu cita</h2>
+    <form action="#" method="post">
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="servicio">Servicio:</label>
+      <select id="servicio" name="servicio" required>
+        <option value="">--Selecciona--</option>
+        <option value="corte">Corte y Peinado</option>
+        <option value="coloracion">Coloración</option>
+        <option value="manicure">Manicura y Pedicura</option>
+        <option value="facial">Tratamiento Facial</option>
+        <option value="maquillaje">Maquillaje y Peinado</option>
+        <option value="masaje">Masaje Relajante</option>
+      </select>
+
+      <label for="fecha">Fecha:</label>
+      <input type="date" id="fecha" name="fecha" required>
+
+      <label for="hora">Hora:</label>
+      <input type="time" id="hora" name="hora" required>
+
+      <label for="telefono">Teléfono:</label>
+      <input type="tel" id="telefono" name="telefono" required>
+
+      <input type="submit" value="Reservar cita">
+    </form>
+  </section>
+
+  <section id="contacto">
+  <h2>Contacto</h2>
+    <p>📍 Dirección: Calle Belleza #123, Tuxpan, Veracruz</p>
+    <p>📞 Teléfono: (783) 106-1184</p>
+    <p>📧 Atención al cliente: <a href="mailto:contacto@beautystudio.com.mx">contacto@beautystudio.com.mx</a></p>
+    <p>📅 Citas y reservaciones: <a href="mailto:citas@beautystudio.com.mx">citas@beautystudio.com.mx</a></p>
+    <p>🧾 Facturación: <a href="mailto:facturas@beautystudio.com.mx">facturas@beautystudio.com.mx</a></p>
+  </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 Beauty Studio S.A. | Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
